@@ -1,0 +1,10 @@
+{
+  "profiles": {
+    "BarberiaApp": {
+      "commandName": "Project"
+    },
+    "Container (Dockerfile)": {
+      "commandName": "Docker"
+    }
+  }
+}
